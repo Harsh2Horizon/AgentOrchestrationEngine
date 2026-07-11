@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go version *)",
+      "Bash(go build *)",
+      "Bash(go vet *)",
+      "Bash(gofmt -l .)",
+      "Bash(gofmt -w internal/agents/registry.go internal/planner/engine.go internal/planner/store.go)",
+      "Bash(go test *)",
+      "Bash(go run *)",
+      "Skill(claude-api)",
+      "Bash(timeout 30 go get github.com/anthropics/anthropic-sdk-go)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(go get *)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(command -v ant)",
+      "Bash(ant auth *)",
+      "Bash(gofmt -w examples/main.go internal/llm/agent.go internal/llm/llm.go internal/tools/coding.go)",
+      "Bash(gofmt -l internal/llm internal/planner)"
+    ]
+  }
+}
